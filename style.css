@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #333;
+}
+
+.wrapper {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* NAVBAR */
+nav {
+    background: #f5f5ed;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav .wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 75px;
+    flex-wrap: wrap;
+}
+
+.logo a {
+    font-size: 24px;
+    font-weight: bold;
+    color: #315c36;
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.menu ul li a {
+    color: #333;
+    font-weight: bold;
+    padding: 12px;
+    display: block;
+}
+
+.menu ul li a:hover {
+    color: #528b48;
+}
+
+/* HERO */
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-text {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.hero-text p {
+    font-size: 17px;
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+.hero-text h1 {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.hero-text h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.tombol {
+    display: inline-block;
+    background: #527b46;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.tombol:hover {
+    background: #365c32;
+}
+
+/* TENTANG */
+.tentang {
+    padding: 80px 0;
+}
+
+.tentang .wrapper {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.gambar {
+    flex: 1;
+}
+
+.gambar img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.isi {
+    flex: 1;
+}
+
+.deskripsi {
+    color: #668c51;
+    font-weight: bold;
+}
+
+.isi h2 {
+    font-size: 35px;
+    margin: 15px 0;
+    color: #315c36;
+}
+
+.isi p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* JUDUL */
+.judul {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.judul p {
+    color: #668c51;
+    font-weight: bold;
+}
+
+.judul h2 {
+    font-size: 35px;
+    color: #315c36;
+    margin-top: 10px;
+}
+
+/* WISATA */
+.wisata {
+    background: #f5f7f0;
+    padding: 70px 0;
+}
+
+.kartu-list {
+    display: flex;
+    gap: 25px;
+}
+
+.kartu {
+    flex: 1;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    padding-bottom: 20px;
+}
+
+.kartu img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.kartu h3 {
+    color: #315c36;
+    margin: 15px;
+}
+
+.kartu p {
+    margin: 0 15px;
+    line-height: 1.6;
+}
+
+/* POTENSI */
+.potensi {
+    padding: 70px 0;
+}
+
+.potensi-list {
+    display: flex;
+    gap: 20px;
+}
+
+.potensi-item {
+    flex: 1;
+    background: #f5f7f0;
+    padding: 30px 20px;
+    border-radius: 8px;
+}
+
+.potensi-item h3 {
+    color: #315c36;
+    margin-bottom: 15px;
+}
+
+.potensi-item p {
+    line-height: 1.7;
+}
+
+/* KONTAK */
+.kontak {
+    background: #315c36;
+    color: white;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.kontak h2 {
+    margin-bottom: 20px;
+}
+
+.kontak p {
+    margin: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #263d29;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 768px) {
+
+    nav .wrapper {
+        justify-content: center;
+        padding: 15px 0;
+    }
+
+    .menu ul {
+        justify-content: center;
+    }
+
+    .menu ul li a {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero-text h1 {
+        font-size: 38px;
+    }
+
+    .tentang .wrapper {
+        flex-direction: column;
+    }
+
+    .kartu-list,
+    .potensi-list {
+        flex-direction: column;
+    }
+
+    .kartu img {
+        height: 230px;
+    }
+}
